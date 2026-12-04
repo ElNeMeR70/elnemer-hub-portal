@@ -21,7 +21,7 @@ const i18n = {
     stat_repos: "مستودع عام حي",
     stat_suites: "حزم سيادية كبرى",
     stat_langs: "لغات برمجية سيادية",
-    stat_prs: "PRs (11 مدمج بـ main)",
+    stat_prs: "PRs (18 مدمج بـ main)",
     packages_title: "📦 حزم السجلات الرسمية (Official Package Registries)",
     filter_suite: "الحزمة التخصصية:",
     filter_lang: "لغة البرمجة:",
@@ -50,7 +50,7 @@ const i18n = {
     stat_repos: "Live Public Repos",
     stat_suites: "Specialized Suites",
     stat_langs: "Polyglot Languages",
-    stat_prs: "PRs (11 Merged on Main)",
+    stat_prs: "PRs (18 Merged on Main)",
     packages_title: "📦 Official Package Registries",
     filter_suite: "Specialized Suite:",
     filter_lang: "Language:",
@@ -146,7 +146,7 @@ async function loadData() {
 function renderSuiteTabs() {
   const container = document.getElementById("suiteTabs");
   const t = i18n[currentLang];
-  container.innerHTML = `<button class="filter-pill ${selectedSuite === 'all' ? 'active' : ''}" data-suite="all">${t.all} (7,201+)</button>`;
+  container.innerHTML = `<button class="filter-pill ${selectedSuite === 'all' ? 'active' : ''}" data-suite="all">${t.all} (7,260+)</button>`;
 
   allData.suites.forEach((s, idx) => {
     const label = currentLang === 'ar' ? s.ar : s.en;
