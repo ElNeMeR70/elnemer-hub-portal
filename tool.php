@@ -51,7 +51,8 @@ $descriptionsAr = [
     5 => "محرك معالجة لغة عربية طبيعية (Arabic NLP) يوفر تجذير الكلمات، الإعراب الآلي، ضبط التشكيل وتصنيف النصوص بدقة فائقة.",
     6 => "محرك تحليل مالي وإدارة مخاطر كمية (Quantitative Finance & Risk) بلغة {$langUpper} لحساب احتمالات السوق، تسعير المشتقات ونماذج المحافظ الاستثمارية.",
     7 => "نظام ذكاء اصطناعي معلوماتي حيوي (Bioinformatics & Genomic AI) لتحليل التسلسلات الجينومية والبروتينية والتنبؤ بالبنى الجزيئية.",
-    8 => "أداة هندسية وواجهة سطر أوامر (Developer CLI & Engineering Utility) بلغة {$langUpper} بدون أي اعتماديات خارجية لتسريع عمل المبرمجين، فحص الكود والأمان، وتوليد النماذج والاختبارات الآلية."
+    8 => "أداة هندسية وواجهة سطر أوامر (Developer CLI & Engineering Utility) بلغة {$langUpper} بدون أي اعتماديات خارجية لتسريع عمل المبرمجين، فحص الكود والأمان، وتوليد النماذج والاختبارات الآلية.",
+    9 => "محرك أنظمة وأداة DevOps فائقة الأداء (Systems & DevOps CLI) مكتوبة بلغة {$langUpper} بدون اعتماديات خارجية لفحص الشبكات والحاويات والسجلات بأعلى سرعة."
 ];
 
 $descriptionsEn = [
@@ -63,7 +64,8 @@ $descriptionsEn = [
     5 => "Deep Arabic Natural Language Processing engine in {$langUpper}, featuring morphological stemmers, diacritic restoration, syntax parsers, and named entity recognition.",
     6 => "Institutional-grade quantitative analytics and financial risk engine in {$langUpper}, implementing Monte Carlo simulations, volatility surfaces, and Black-Scholes/Bachelier pricing.",
     7 => "Computational biology and genomic AI toolkit in {$langUpper}, engineered for sequence alignment, MSA matrix calculations, variant impact scoring, and structural analysis.",
-    8 => "Zero-dependency developer CLI and software engineering toolkit in {$langUpper}, built for static analysis, schema codegen, security linting, and production reliability."
+    8 => "Zero-dependency developer CLI and software engineering toolkit in {$langUpper}, built for static analysis, schema codegen, security linting, and production reliability.",
+    9 => "High-performance zero-dependency systems and DevOps CLI utility written in {$langUpper} for low-latency networking, security auditing, and observability."
 ];
 
 $descAr = isset($descriptionsAr[$tool['s']]) ? $descriptionsAr[$tool['s']] : "أداة برمجية سيادية مفتوحة المصدر من تطوير المهندس محمود بك النمر.";

@@ -146,7 +146,7 @@ async function loadData() {
 function renderSuiteTabs() {
   const container = document.getElementById("suiteTabs");
   const t = i18n[currentLang];
-  container.innerHTML = `<button class="filter-pill ${selectedSuite === 'all' ? 'active' : ''}" data-suite="all">${t.all} (7,260+)</button>`;
+  container.innerHTML = `<button class="filter-pill ${selectedSuite === 'all' ? 'active' : ''}" data-suite="all">${t.all} (7,310+)</button>`;
 
   allData.suites.forEach((s, idx) => {
     const label = currentLang === 'ar' ? s.ar : s.en;
